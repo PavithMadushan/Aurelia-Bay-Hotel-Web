@@ -1,0 +1,60 @@
+
+:root {
+  /* Brand colors */
+  --brand-primary: #66745c;
+  --brand-primary-hover: #526149;
+  --brand-secondary: #d8c5a5;
+  --brand-accent: #b98c5a;
+
+  /* Backgrounds */
+  --background: #faf9f6;
+  --surface: #ffffff;
+  --surface-muted: #f1efe9;
+
+  /* Text */
+  --foreground: #292c26;
+  --text-muted: #85877f;
+
+  /* Borders */
+  --border: #e8e5de;
+
+  /* Typography */
+  --font-display: var(--font-cormorant);
+  --font-body: var(--font-dm-sans);
+
+  /* Spacing */
+  --spacing-section: clamp(4rem, 8vw, 7rem);
+  --spacing-container: clamp(1.25rem, 5vw, 5rem);
+
+  /* Border radius */
+  --radius-card: 1rem;
+  --radius-button: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 12px 40px rgb(41 44 38 / 7%);
+}
+
+@theme inline {
+  --color-brand: var(--brand-primary);
+  --color-brand-hover: var(--brand-primary-hover);
+  --color-brand-secondary: var(--brand-secondary);
+  --color-brand-accent: var(--brand-accent);
+
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-muted: var(--surface-muted);
+  --color-foreground: var(--foreground);
+  --color-muted: var(--text-muted);
+  --color-border: var(--border);
+
+  --font-display: var(--font-display);
+  --font-body: var(--font-body);
+
+  --spacing-section: var(--spacing-section);
+  --spacing-container: var(--spacing-container);
+
+  --radius-card: var(--radius-card);
+  --radius-button: var(--radius-button);
+
+  --shadow-card: var(--shadow-card);
+}
