@@ -1,4 +1,3 @@
-
 :root {
   /* Brand colors */
   --brand-primary: #66745c;
@@ -19,27 +18,29 @@
   --border: #e8e5de;
 
   /* Typography */
-  --font-display: var(--font-cormorant);
-  --font-body: var(--font-dm-sans);
+  --site-font-display: var(--font-cormorant);
+  --site-font-body: var(--font-dm-sans);
 
   /* Spacing */
-  --spacing-section: clamp(4rem, 8vw, 7rem);
-  --spacing-container: clamp(1.25rem, 5vw, 5rem);
+  --site-spacing-section: clamp(4rem, 8vw, 7rem);
+  --site-spacing-container: clamp(1.25rem, 5vw, 5rem);
 
   /* Border radius */
-  --radius-card: 1rem;
-  --radius-button: 999px;
+  --site-radius-card: 1rem;
+  --site-radius-button: 999px;
 
   /* Shadows */
-  --shadow-card: 0 12px 40px rgb(41 44 38 / 7%);
+  --site-shadow-card: 0 12px 40px rgb(41 44 38 / 7%);
 }
 
 @theme inline {
+  /* Brand colors */
   --color-brand: var(--brand-primary);
   --color-brand-hover: var(--brand-primary-hover);
   --color-brand-secondary: var(--brand-secondary);
   --color-brand-accent: var(--brand-accent);
 
+  /* Backgrounds and text */
   --color-background: var(--background);
   --color-surface: var(--surface);
   --color-surface-muted: var(--surface-muted);
@@ -47,14 +48,18 @@
   --color-muted: var(--text-muted);
   --color-border: var(--border);
 
-  --font-display: var(--font-display);
-  --font-body: var(--font-body);
+  /* Typography */
+  --font-display: var(--site-font-display);
+  --font-body: var(--site-font-body);
 
-  --spacing-section: var(--spacing-section);
-  --spacing-container: var(--spacing-container);
+  /* Spacing */
+  --spacing-section: var(--site-spacing-section);
+  --spacing-container: var(--site-spacing-container);
 
-  --radius-card: var(--radius-card);
-  --radius-button: var(--radius-button);
+  /* Border radius */
+  --radius-card: var(--site-radius-card);
+  --radius-button: var(--site-radius-button);
 
-  --shadow-card: var(--shadow-card);
+  /* Shadows */
+  --shadow-card: var(--site-shadow-card);
 }
